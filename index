@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elijah Walker | Personal Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+      padding: 0;
+      margin: 0;
+    }
+    header {
+      background: #002f6c;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h1, h2 {
+      color: #002f6c;
+    }
+    section {
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    section.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .skills-list {
+      list-style: square;
+      padding-left: 1.5rem;
+    }
+    .button {
+      display: inline-block;
+      background: #002f6c;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 1rem;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    footer {
+      background: #002f6c;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem 1rem;
+    }
+    footer p {
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="scroll-reveal" style="color: white;">Elijah Walker</h1>
+    <p>Customer Experience Builder | System Designer | Personal Growth Advocate</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>I currently work at a company called Clear Choice Windows where we sell and install impact windows and doors. My job is customer relations manager and inside sales.</p>
+      <p>I am 32 years old and when I was 17 years old I was in a car accident that almost killed me and left me blind.</p>
+      <p>I got married to my wife on December 14th 2024 but have been with my wife for 10 years on August 18th 2025.</p>
+      <p>I just bought my first home and am constantly improving it.</p>
+      <p>I have a 4 year old golden doodle named river but I think he is really just a human trapped in a dogs body.</p>
+      <p>I was a personal trianer and nutriton coach for a little over 6 years and I love fitness.</p>
+      <p> I have a back ground in web development and coded this website from scratch.</p>
+      <p>I have owned an operated 3 of my own LLC's</p>
+      <p> I enjoy reading self development books (The compound Efect is my all time favorite). I also like coding, exercising, going to the shooting range, going bowling, cooking and most of all hanging out with frineds (I have the best back yard bbq set up) </p>
+      <p>Check out <a href="#my-story" style="color: #002f6c; text-decoration: underline;">my story</a> to see how I went from laying in a hospital bed to helping run a multi-million dollar company (It's a little long, but I promise it's worth it).</p>
+
+    </section>
+
+    <section>
+      <h2>What I Do</h2>
+      <ul>
+        <li>Customer Service and Follow ups</li>
+        <li>Custom CRM & Workflow Development</li>
+        <li>Interactive Quote Design & Automation</li>
+        <li>Client Communication & Retention</li>
+        <li>Personal Goal Systems & Habit Tracking</li>
+        <li>Process Optimization & Time-Saving Innovation</li>
+        <li>Frontline Team Training & Support Systems</li>
+        <li>Educational Content & Self-Service Tool Creation</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <ul class="skills-list">
+        <li>System creation and automation</li>
+        <li>Customer service and relationship building</li>
+        <li>Sales and upselling strategies</li>
+        <li>Marketing and digital presence</li>
+        <li>Web design and backend development</li>
+        <li>Leadership and team training</li>
+        <li>Goal setting and achievement systems</li>
+        <li>Creative problem solving and process improvement</li>
+        <li>Email communication and quote management</li>
+        <li>Workflow analysis and simplification</li>
+        <li>High-empathy support and conflict resolution</li>
+        <li>Digital product feedback and user experience improvements</li>
+    
+    
+      </ul>
+      <p>These are just a few of my strengths — you’ll discover more as you explore this site and learn about <a href="#my-story" style="color: #002f6c; text-decoration: underline;">my story.</a></p>
+    </section>
+
+    <section>
+     <h2>Projects & Impact</h2>
+      <ul class="skills-list">
+        <li><strong>Internal Systems Overhaul – Clear Choice Windows:</strong> Developed a custom backend that reduced quoting time from days to hours and unified all customer data in one place.</li>
+        <li><strong>Interactive Quoting Experience:</strong> Designed scroll-over web quotes with tooltips to reduce customer confusion and elevate the company’s professional image.</li>
+        <li><strong>Sales Growth Transformation:</strong> Helped Clear Choice grow from 1–2 sales a week to 5–6 by streamlining operations, improving follow-ups, and elevating the customer experience.</li>
+        <li><strong>Mastermind Coaching Group:</strong> Led a free group that helped members improve their lives, careers, and financial stability through weekly goal-setting sessions and personal mentorship.</li>
+        <li><strong>Custom CRM for Nonprofit:</strong> Building a donation and volunteer tracking system from scratch for Hope Restored, a nonprofit providing support and supplies to the homeless.</li>
+        <li><strong>Field Team Integration:</strong> Built a job-specific chat platform that replaced a paid app, saved hours of admin work, and gave field teams real-time job access and communication.</li>
+        <li><strong>Online Coaching Expansion:</strong> Scaled a personal training business using digital strategies, then coached other trainers on how to do the same while managing Zoom training sessions and marketing strategy.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Personal Mission</h2>
+      <p>Outside of work, I’m building a nonprofit called <strong>Hope Restored</strong> to support the homeless in my area. I’m developing a CRM to manage donations and resources while working toward creating a physical space that offers shelter, food, and support.</p>
+    </section>
+
+    <section id="my-story">
+  <h2>My Story</h2>
+      <p>When I was 17 years old, I was a passenger in a car accident that should have killed me. I was airlifted to the nearest hospital where they immediately started brain surgery. From this accident, I was left completely blind in one eye and partially blind in the other.</p>
+
+  <p>I remember being taught how to walk again and how to live with my limited vision. I worked hard during my physical therapy, occupational therapy, and speech therapy to get back to where I was. The doctors said I would be in the hospital for months—I was out in 3 weeks. They told me it was a miracle, and I should be grateful.</p>
+
+  <p>As a 17-year-old who had just gotten his license and was finally feeling independent, I didn’t see how I should feel grateful. My vision had been taken from me, and I would struggle to get back to my full self. After returning home, I was angry and determined to be the same old me. I remember hiding a dumbbell in my closet so I could exercise without my parents knowing (I was restricted to lifting 5 lbs).</p>
+
+  <p>I made it my mission to get back to my old self, not realizing that it would be a marathon, not a sprint. After jumping around jobs and taking classes I wasn’t sure I liked, I eventually started my own personal training business. Fitness was something I could always control.</p>
+
+  <p>I ran a successful business being the salesman, the trainer, the customer service rep, and sometimes even the therapist. I learned how to talk to people and figure out what they really wanted. I learned that most good sales strategies are just about listening to what the customer/client wants and having them discover what it will take to get them there.</p>
+
+  <p>During that time, I read a lot of self-development books—my favorite being *The Compound Effect*. I started creating structured goals and daily systems. I built a morning, mid-day, and nighttime routine to help me refocus and track my consistency. I realized I could help people with more than just fitness.</p>
+
+  <p>I created a free mastermind group that met weekly. We discussed our goals, celebrated wins, and worked through setbacks. I helped people find better jobs, make more money, improve their careers, and create structure in their personal lives—everything from setting laundry days to budgeting around DoorDash.</p>
+  
+
+  <p>I continued training clients, but I wanted to expand online. I hired a business coaching company and within a month, I was flooded with clients. The company offered me a refund in exchange for joining their team. I accepted and quickly became a core part of their operation—hosting Zooms, writing content, and coaching trainers 1-on-1 on how to run their business and what sytems to put in place for growth.</p>
+
+  <p>Unfortunately, I wasn’t being paid. The owner kept saying all the money had to go back into ads and the business. After 8 months with no pay, I realized I was being taken advantage of and quit. I returned to training but had lost momentum, so I started looking at other options.</p>
+  
+  <p> During my time as a personal trainer, group coach and digital marketing mentor I met my now wife Lexi. She motivated me and always supported anything I did.</p>
+  
+  <p>I knew eventually I would need to make a steady income so I could afford to buy a home and an engamnet ring to start our life together</p>
+  
+  <p>This motivated me to start looking for high paying jobs with steady income and remote options (Because I can't drive I would need a job I could do from home.). I stumbled upon web development and it seemed like a good fit</p>
+
+  <p>I enrolled in a UCF Full Stack Web Development Bootcamp. I learned how to create fully functional websites, but when I started looking for a job in this field I couldn't find anything remote or that I was qualified for. I couldn’t afford to go long without income. I interviewed at Clear Choice Windows and was hired on the spot—as a receptionist. (This worked out becasue I could get a ride from my brohter who also works there.)</p>
+
+  <p>At Clear Choice, I started by answering phones and entering customer info in multiple platforms: Google Calendar, QuickBooks, and more. My coworker would write measurements by hand, then come back to the office and manually enter them into Clear Quote. Quotes were getting sent out 3–4 days after the estimate.</p>
+
+  <p>I saw opportunities to improve. First, I created a Google Form my coworker could use on-site. That form would send the info to me in real-time so I could start the quote process sooner. Quotes were going out the next day.</p>
+
+  <p>Next, I realized we were entering the same customer info over and over again—into different platforms. So I built a backend system from scratch. Now, when a call comes in, I enter the info once, and it’s used everywhere—from scheduling to quoting.</p>
+
+  <p>The system creates a customer page with appointment info and pre-fills the quote form. My coworker’s notes automatically build the quote the customer sees, formatted in a clean, professional layout. Quotes now go out within 1–2 hours of the estimate.</p>
+
+  <p>I also added a centralized place to upload customer documents, contracts, and reports so that when a customer calls, I can have their page pulled up before even answering. This massively improved customer satisfaction.</p>
+
+  <p>Another coworker spent hours each Friday preparing chats for installers. I created an internal chat tool tied to the customer pages that pulled in all the info automatically. It replaced the paid chat tool and saved my co-worker over an hour a week of work.</p>
+
+  <p>Customers were still calling confused about their quotes—asking about terms like “Low-E” or why vinyl was chosen. So I built an interactive quote: when they hover over a term, it gives a friendly explanation. Now we educate while we sell.</p>
+
+  <p>I added one-click follow-up emails, confirmation texts, and more. Every time I saw friction, I solved it with systems. I’ve continued to evolve the platform, and now Clear Choice runs like a smooth, modern operation. When I started, we were doing 1–2 sales a week. Now, we average 5–6.</p>
+  
+  <p>During my time at Clear Choice I doubled my hourly pay which has allowed me and Lexi to buy a house and get married. People are always asking how married life is and to be completely honest it is amazing. Me and my wife have done several projects to our home to make it feel like ours. We do everyting as a team and I coulnd't be happier.</p>
+  
+  <p> I finally have everything I dreamed of before my accident. The house, the girl, the great job with high pay but I recently have been feeling I am missing something. I feel I am missing that drive for growth. The feeling of meaning in my work. I have helped this company improve so much that now it is smooth sailing everyday. (Not that I am complaing). I am just ready for my next step and want that drive, that grind back in my life. I miss the feeling of waking up everyday and looking forward to making a difference.</p>
+  
+  <p> I have never let my disabilty hold me back, in fact I have actually learned alot from my accidnet and I feel it is the reason I am where I am today.</p>
+
+  <p>Today, I’m the Customer Relations Manager and inside sales rep. I have a big role and help the owners make decisions for the company. I still love my job, but I’m looking for a new challenge where I can grow and keep building systems that make businesses run smarter and customers feel taken care of.</p>
+</section>
+
+<section>
+    <h2>Life Goals</h2>
+    <li>Write a self development book</li>
+    <li>Write a cook book</li>
+    <li>Live a truly happy life</li>
+    <li>Be a great husband, son and brother</li>
+    <li>Buy enough land to build my dream home and have my brohter build his dream home on it too</li>
+    <li>Start a non profit to help the homeless</li>
+    <li>Support my wifes dream of openng an animal rescue for dogs called Bonnies Safe Space (The name of the first dog we owned together)</li>
+</section>
+
+    <section>
+      <h2>Get in Touch</h2>
+      <p>Email: HopeRestoredFlorida@gmail.com<br />
+         Phone: (772) 924-4155</p>
+      
+    </section>
+  </div>
+
+  <footer>
+    <p>
+      Be the hardest worker in the
+      <span style="text-decoration: line-through;">room</span>
+      <span style="font-weight: bold;">building</span>.
+    </p>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1
+    });
+
+    document.querySelectorAll('section').forEach(section => {
+      observer.observe(section);
+    });
+  </script>
+</body>
+</html>
+
